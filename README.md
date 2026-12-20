@@ -35,6 +35,8 @@ Android를 중심으로, **Kotlin Multiplatform / Compose Multiplatform**까지 
 
 | 프로젝트 | 설명 | 연도 | 형태 | 비고 |
 |:---|:---|:---:|:---:|:---|
+| [**보드데이즈**](https://apps.apple.com/kr/app/%EB%B3%B4%EB%93%9C%EB%8D%B0%EC%9D%B4%EC%A6%88/id6824725291) | 보드게임을 검색·추천받고 후기를 나누는 앱 | 2026 | 팀 | [iOS](https://apps.apple.com/kr/app/%EB%B3%B4%EB%93%9C%EB%8D%B0%EC%9D%B4%EC%A6%88/id6824725291) 출시 |
+| [**쓸데없도감**](https://apps.apple.com/kr/app/%EC%93%B8%EB%8D%B0%EC%97%86%EB%8F%84%EA%B0%90/id6793761731) | 사진 속 물건의 쓸데없음 지수를 분석하고 나만의 도감에 모으는 앱 | 2026 | 팀 | [iOS](https://apps.apple.com/kr/app/%EC%93%B8%EB%8D%B0%EC%97%86%EB%8F%84%EA%B0%90/id6793761731) 출시 |
 | <img src="https://play-lh.googleusercontent.com/DejVQF94cQe-JWSU57Q434BLCTiU2EvnBw1CUl_-jcMAty9HO62hiBmOVnEUI5WQrGht3uAWOy_LuNyELFjt=w240-h480-rw" width="72" height="72"/><br/>[**얼마고 (AllMaGo)**](https://play.google.com/store/apps/details?id=com.wonddak.allmago.androidApp) | 복잡한 **N빵 계산 / 모임 정산**을 쉽게 정리하는 앱 | 2026 | 개인 | [Android](https://play.google.com/store/apps/details?id=com.wonddak.allmago.androidApp) / [iOS](https://apps.apple.com/kr/app/%EC%96%BC%EB%A7%88%EA%B3%A0/id6761168767) 출시 |
 | <img src="https://play-lh.googleusercontent.com/9OGmx05m2LbxTHQ_vqeYpIzO1e7hQO16rIQ8Q4_ZW0vNlq-mN6_dvPEdwmBY1A0ZasYKA-ydYCyb0cQuLES7ybI=w240-h480-rw" width="72" height="72"/><br/>[**Moo!ments**](https://play.google.com/store/apps/details?id=io.project.mooment&hl=en&pli=1) | 소확행 기록 앱 | 2025 | 팀 | Android |
 | [**Boas**](https://play.google.com/store/apps/details?id=com.wonddak.boas.androidApp&hl=ko) | 간단한 점수판과 타이머를 활용한 보드게임 점수 기록 앱 | 2025 | 개인 | Android 출시 |
